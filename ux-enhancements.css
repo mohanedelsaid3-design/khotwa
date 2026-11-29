@@ -1,0 +1,59 @@
+/* V5 patient-centred usability, voice and profile-photo additions */
+:root{scroll-behavior:smooth;scroll-padding-top:92px}
+html{scroll-behavior:smooth}
+body{font-size:17px;line-height:1.82}
+button,a,input,select,textarea{font-family:'Cairo',sans-serif}
+button,.btn,.nav-cta,.nav-account,.menu-toggle,.table-action,.side-link{min-height:44px}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b!important;outline-offset:3px!important}
+.hero-lead,.section-heading>p,.info-card p,.risk-card p,.symptom-card p,.advice-card p,.myth-answer p,.extra-info-card p,.exercise-card-body>p,.exercise-details li{font-size:16px;line-height:1.9}
+.action-plan-section{background:linear-gradient(180deg,#f1f8fb 0%,#fff 100%)}
+.action-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+.plan-step-card{position:relative;background:#fff;border:1px solid #dceaf0;border-radius:18px;padding:22px 20px 18px;box-shadow:0 8px 28px rgba(15,67,91,.06);transition:transform .22s ease,box-shadow .22s ease;min-width:0}
+.plan-step-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(15,67,91,.1)}
+.plan-step-number{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:12px;background:#e6f5fc;color:#0275ad;font-weight:900;font-size:16px}
+.plan-step-card h3{font-size:20px;line-height:1.55;color:#17445a;margin:14px 0 7px}
+.plan-step-card p{font-size:15px;line-height:1.9;color:#4b6472;margin:0 0 14px}
+.plan-step-tag{display:inline-flex;padding:6px 11px;border-radius:30px;background:#e9f8f4;color:#087d70;font-size:12px;font-weight:800}
+.plan-checklist-card{background:#fff;border:1px solid #d9e9ef;border-radius:20px;padding:22px;margin:26px 0;box-shadow:0 10px 32px rgba(15,67,91,.06)}
+.plan-checklist-head{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.plan-checklist-head h3{font-size:22px;color:#16475e;margin:4px 0}
+.plan-checklist-head p,.plan-checklist-note{font-size:14px;color:#607885;line-height:1.8;margin:4px 0 12px}
+.plan-progress-ring{flex:0 0 76px;height:76px;border:5px solid #d9f2eb;border-radius:50%;display:grid;place-content:center;text-align:center;color:#0d8e7e}
+.plan-progress-ring strong{font-size:19px;line-height:1.2}.plan-progress-ring small{font-size:10px}
+.plan-progress-track{height:10px;background:#edf3f6;border-radius:20px;overflow:hidden;margin:12px 0 18px}
+.plan-progress-track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#0d9488,#0284c7);border-radius:20px;transition:width .3s ease}
+.plan-checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plan-checklist label{display:flex;align-items:flex-start;gap:11px;background:#f8fbfc;border:1px solid #e2edf1;border-radius:12px;padding:13px;font-size:14px;color:#294b5d;line-height:1.8;cursor:pointer}
+.plan-checklist input{width:20px;height:20px;flex:0 0 20px;margin:3px 0 0;accent-color:#0d9488}
+.plan-checklist label:has(input:checked){background:#effaf6;border-color:#a8dfd1}
+.do-not-panel,.symptom-flare-card{display:flex;gap:16px;align-items:flex-start;border-radius:17px;padding:20px;margin:18px 0}
+.do-not-panel{background:#fff8f3;border:1px solid #f5d7c6}.do-not-icon{display:grid;place-items:center;flex:0 0 38px;height:38px;border-radius:50%;background:#ffe4d8;color:#b5472f;font-weight:900;font-size:21px}
+.do-not-panel h3{font-size:19px;color:#8d3f2b;margin:0 0 8px}.do-not-panel ul{padding-inline-start:20px;margin:0;color:#614c45;font-size:14px;line-height:1.9}.do-not-panel li+li{margin-top:5px}
+.symptom-flare-card{display:block;background:#eff8fd;border:1px solid #cce6f4;color:#284f66}.symptom-flare-card strong{display:block;color:#075f91;font-size:17px;margin-bottom:5px}.symptom-flare-card p{font-size:14px;line-height:1.9;margin:0}
+.exercise-audio-guide{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;margin:0 0 12px;background:#f1f8fb;border:1px solid #d9eaf0;border-radius:12px}
+.exercise-audio-guide button{border:0;border-radius:10px;padding:9px 13px;min-height:42px;font-size:13px;font-weight:800;cursor:pointer}
+.voice-guide-button{background:#e0f2fe;color:#075985}.voice-guide-stop{background:#fff;color:#526978;border:1px solid #d5e1e7!important}.exercise-audio-guide button:disabled{opacity:.5;cursor:not-allowed}
+.exercise-audio-guide small{flex:1 1 100%;font-size:11px;line-height:1.7;color:#607885}
+.secondary-source-link{margin-top:7px}
+.profile-photo-editor{display:flex;align-items:center;gap:18px;padding:15px;border:1px solid #deebf0;border-radius:15px;background:#f8fbfc;margin-bottom:5px}
+.profile-photo-preview,.profile-mini .avatar{width:92px;height:92px;flex:0 0 92px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#e5f4fb;color:#0577a9;font-size:32px;font-weight:900;border:3px solid #fff;box-shadow:0 0 0 1px #d3e6ee}
+.profile-photo-preview img,.profile-mini .avatar img{display:block;width:100%;height:100%;object-fit:cover}
+.profile-photo-copy{display:grid;gap:6px;min-width:0}.profile-photo-copy label{font-size:14px;font-weight:900;color:#254c60}.profile-photo-copy input{max-width:100%;font-size:13px}.profile-photo-copy small{font-size:12px;color:#647e8c;line-height:1.7}.text-button,.voice-delete-button{border:0;background:none;color:#0879a8;text-decoration:underline;font-size:12px;font-weight:800;cursor:pointer;justify-self:start;min-height:36px}
+.voice-privacy-note{padding:12px 14px;border-radius:12px;border:1px solid #f1dcab;background:#fffbeb;color:#705822;font-size:12px;line-height:1.85}
+.voice-tools-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:7px 0 11px}
+.voice-tools-row button,.voice-tools-host button{min-height:40px;border:1px solid #cfe2e9;background:#f2f9fc;color:#135b78;border-radius:10px;padding:7px 12px;font-size:12px;font-weight:800;cursor:pointer}
+.voice-tools-row button:disabled,.voice-tools-host button:disabled{opacity:.55;cursor:not-allowed}
+.voice-tool-status{font-size:11px;color:#557380;line-height:1.7}.voice-tool-status.is-error{color:#b43e37}
+.record-button.is-recording{background:#fff0ef!important;border-color:#edc5c1!important;color:#ad3f37!important;animation:recordPulse 1.25s infinite}
+.voice-tools-host{display:grid;gap:7px;margin:8px 0}.voice-tools-host .voice-player-card{margin-top:5px}
+.voice-player-host{margin-top:8px}.voice-player-card{display:grid;gap:7px;padding:11px;border:1px solid #d9e8ee;border-radius:12px;background:#f7fbfd}.voice-player-card strong{font-size:12px;color:#345a6c}.voice-player-card audio{width:100%;min-height:38px}.voice-player-card .voice-delete-button{font-size:11px}
+.request-item .voice-player-host{max-width:300px;margin-top:8px}
+.patient-history-identity img,.patient-cell img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+@keyframes recordPulse{50%{box-shadow:0 0 0 5px rgba(210,65,56,.12)}}
+@media(max-width:900px){.action-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){body{font-size:16px}.action-plan-grid{grid-template-columns:1fr;gap:12px}.plan-step-card{padding:17px}.plan-step-card h3{font-size:18px}.plan-checklist-card{padding:15px}.plan-checklist-head{align-items:flex-start}.plan-checklist-head h3{font-size:18px}.plan-checklist{grid-template-columns:1fr}.do-not-panel,.symptom-flare-card{padding:14px;gap:10px}.do-not-panel h3{font-size:17px}.profile-photo-editor{align-items:flex-start;padding:12px;gap:12px}.profile-photo-preview,.profile-mini .avatar{width:74px;height:74px;flex-basis:74px}.profile-photo-copy input{width:100%;font-size:11px}.exercise-audio-guide{align-items:stretch}.exercise-audio-guide button{flex:1 1 auto}.voice-tools-row button,.voice-tools-host button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){html,:root{scroll-behavior:auto!important}.plan-step-card,.plan-progress-track span,.record-button.is-recording{animation:none!important;transition:none!important}}
+
+.account-patient-cell{display:flex;align-items:center;gap:9px}.account-avatar-fallback{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#e7f5fb;color:#0879a8;font-weight:900;font-size:14px}.account-patient-cell>div{display:grid;gap:2px}
+
+.patient-history-identity{display:flex;align-items:center;gap:12px}.patient-history-identity>div{display:grid;gap:2px}.patient-history-identity .account-avatar-fallback{width:42px;height:42px;flex:0 0 42px}

@@ -1,0 +1,44 @@
+/* Patient-first information architecture and less clutter */
+.journey-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
+.journey-link{display:flex;align-items:center;gap:13px;min-width:0;padding:16px 18px;background:#fff;border:1px solid #e1edf2;border-radius:16px;color:#234b60;text-decoration:none;box-shadow:0 8px 24px rgba(18,65,88,.045);transition:transform .2s,border-color .2s,box-shadow .2s}
+.journey-link:hover,.journey-link:focus-visible{transform:translateY(-2px);border-color:#8ecbe1;box-shadow:0 12px 25px rgba(18,65,88,.09);outline:none}
+.journey-number{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:13px;background:#e8f6fb;color:#087caf;font-weight:900;font-size:14px}
+.journey-copy{display:grid;gap:2px;min-width:0}.journey-copy strong{font-size:15px}.journey-copy small{font-size:12px;line-height:1.6;color:#718796}.journey-arrow{margin-inline-start:auto;color:#0d9488;font-size:20px}
+.safety-first-section{padding:14px 0 26px;background:#fff}
+.safety-first-section .red-flag-panel{margin:0;box-shadow:0 7px 18px rgba(125,66,49,.04)}
+.safety-first-section .red-flag-panel h3{font-size:17px}.safety-first-section .red-flag-panel p{font-size:14px;line-height:1.85}
+#understand .section-heading .eyebrow,#start-plan .section-heading .eyebrow,#daily-care .section-heading .eyebrow,#exercises .section-heading .eyebrow{font-size:13px}
+#understand .risk-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+#understand .risk-card{min-height:0;padding:22px 22px 20px}
+#understand .risk-card h4{font-size:18px;margin-bottom:9px}
+#understand .risk-card p{font-size:15px;line-height:1.85}
+#understand .risk-card .evidence-chip{font-size:12px;line-height:1.7}
+#understand .symptom-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#understand .symptom-card{min-height:0;padding:20px 21px}
+#understand .symptom-card h4{font-size:17px}
+#understand .symptom-card p{font-size:15px;line-height:1.85}
+.action-plan-section{scroll-margin-top:86px}
+.action-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.plan-step-card{padding:22px 22px 18px;display:flex;flex-direction:column;align-items:flex-start}
+.plan-step-card p{font-size:15px;line-height:1.9;margin-bottom:12px}
+.plan-step-link{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding:8px 0 0;color:#087fae;font-weight:800;font-size:13px;text-decoration:none}
+.plan-step-link:hover{text-decoration:underline}
+.deep-info-accordion{background:#fff;border:1px solid #dce9ef;border-radius:17px;box-shadow:0 8px 24px rgba(17,62,84,.045);overflow:hidden}
+.deep-info-accordion>summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:19px 22px;cursor:pointer;list-style:none;color:#20495f;font-size:16px}
+.deep-info-accordion>summary::-webkit-details-marker{display:none}
+.deep-info-accordion>summary:focus-visible{outline:3px solid #74c7e3;outline-offset:-3px}
+.deep-info-icon{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:50%;background:#e9f7fb;color:#087fae;font-weight:900;font-size:21px;transition:transform .2s}
+.deep-info-accordion[open] .deep-info-icon{transform:rotate(45deg)}
+.deep-info-body{padding:0 20px 20px}.deep-info-body .extra-info-grid{padding-top:8px}
+#more-info{padding-top:44px;padding-bottom:44px}
+#more-info .section-heading{margin-bottom:20px}
+#more-info .section-heading h2{font-size:clamp(25px,2.8vw,33px)}
+#more-info .section-heading p{font-size:14px!important}
+#myths .myths-grid{gap:12px}
+#consultation .consult-copy h2{max-width:15ch}
+.auth-photo{width:min(100%,470px);margin:22px 0 0;align-self:center;background:#fff;padding:7px;border:1px solid #e3edf2;border-radius:22px;box-shadow:0 16px 34px rgba(16,66,91,.11)}
+.auth-photo img{display:block;width:100%;height:250px;object-fit:cover;object-position:center 40%;border-radius:16px;background:#e7f1f5}
+.auth-photo figcaption{padding:8px 8px 3px;font-size:11px;line-height:1.6;color:#7b909b;text-align:center}
+.auth-photo figcaption a{color:#087da9;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.journey-strip{grid-template-columns:1fr;gap:9px;margin-top:25px}.journey-link{padding:12px 14px}.journey-copy strong{font-size:14px}.journey-copy small{font-size:11px}#understand .risk-grid,#understand .symptom-grid,.action-plan-grid{grid-template-columns:1fr}.safety-first-section{padding:8px 0 18px}.safety-first-section .red-flag-panel p{font-size:13px}.deep-info-accordion>summary{padding:15px;font-size:14px}.deep-info-body{padding:0 12px 14px}.auth-photo{margin-top:14px}.auth-photo img{height:170px}.auth-photo figcaption{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.journey-link,.deep-info-icon{transition:none!important}.journey-link:hover{transform:none}}

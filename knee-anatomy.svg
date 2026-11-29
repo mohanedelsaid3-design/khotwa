@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" role="img" aria-labelledby="title desc">
+  <title id="title">تشريح مفصل الركبة السليم</title>
+  <desc id="desc">رسم مبسّط لعظام الفخذ والساق والرضفة والغضروف المفصلي في الركبة.</desc>
+  <defs>
+    <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2d4"/><stop offset="1" stop-color="#e8bd7d"/></linearGradient>
+    <linearGradient id="cart" x1="0" x2="1"><stop stop-color="#8bdbca"/><stop offset="1" stop-color="#35a99a"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#3c7890" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="620" height="470" rx="34" fill="#f2f9fb"/>
+  <circle cx="520" cy="80" r="58" fill="#e0f4f0"/><circle cx="88" cy="390" r="69" fill="#e2f1f8"/>
+  <g filter="url(#shadow)">
+    <path d="M255 32 C224 62 219 111 226 157 C231 187 251 205 276 207 C288 207 296 197 303 189 C313 202 327 208 344 203 C371 195 389 167 386 136 C383 94 365 56 337 33 C318 18 275 18 255 32Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M224 220 C248 207 276 206 302 210 C331 206 361 210 389 221 L376 266 L359 419 C357 435 346 445 329 445 L269 445 C252 445 240 434 239 418 L232 267Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M230 204 C250 194 273 192 286 197 C295 200 299 210 303 213 C310 202 324 196 340 197 C358 198 375 207 385 214 L382 227 C359 219 341 216 328 219 C316 221 310 227 303 228 C294 227 283 218 270 217 C254 216 241 221 232 226Z" fill="url(#cart)" stroke="#218f83" stroke-width="3"/>
+    <path d="M232 230 C262 224 344 224 382 231" fill="none" stroke="#61bfae" stroke-width="11" stroke-linecap="round"/>
+    <path d="M206 145 C180 151 165 180 176 204 C184 223 205 230 222 216 C239 201 240 179 226 158 C220 149 214 144 206 145Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M220 221 Q230 240 240 260" fill="none" stroke="#c28b4b" stroke-width="10" stroke-linecap="round"/>
+    <path d="M351 174 Q383 203 372 237" fill="none" stroke="#d18d69" stroke-width="9" stroke-linecap="round"/>
+    <path d="M257 53 Q274 34 301 36" fill="none" stroke="#fff8e9" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <path d="M384 213 L476 155 L541 155" stroke="#168e86" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="384" cy="213" r="6" fill="#168e86"/>
+  <rect x="451" y="123" width="140" height="44" rx="13" fill="#fff" stroke="#cfeae5"/>
+  <path d="M210 175 L111 128 L49 128" stroke="#c28b4b" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="210" cy="175" r="6" fill="#c28b4b"/>
+  <rect x="27" y="96" width="128" height="44" rx="13" fill="#fff" stroke="#f1dfc8"/>
+  
+</svg>

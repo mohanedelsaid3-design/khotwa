@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" role="img" aria-labelledby="title desc">
+  <title id="title">رسم توضيحي مبسط لخشونة الركبة</title>
+  <desc id="desc">مقطع جانبي تعليمي للركبة يوضح ترقق الغضروف وتغيّرات سطح المفصل.</desc>
+  <defs>
+    <linearGradient id="bone" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff0ce"/><stop offset="1" stop-color="#e8bd79"/></linearGradient>
+    <linearGradient id="boneShade" x1="0" x2="1"><stop stop-color="#d99f5b"/><stop offset=".5" stop-color="#f8dfb0"/><stop offset="1" stop-color="#d49c58"/></linearGradient>
+    <linearGradient id="cartilage" x1="0" x2="1"><stop stop-color="#7fd3c2"/><stop offset="1" stop-color="#2a9d91"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#3c7890" flood-opacity=".13"/></filter>
+  </defs>
+  <rect width="620" height="470" rx="34" fill="#edf8fb"/>
+  <circle cx="520" cy="80" r="58" fill="#dff3f0" opacity=".8"/><circle cx="94" cy="385" r="76" fill="#dff0f8" opacity=".8"/>
+  <g filter="url(#shadow)">
+    <!-- Femur -->
+    <path d="M256 36 C222 68 218 112 225 158 C229 184 246 199 267 205 C281 209 291 202 300 192 C310 203 323 210 339 206 C371 198 389 173 386 140 C382 96 364 58 335 35 C317 22 276 21 256 36Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M252 54 C239 88 245 127 253 151 C258 167 269 180 284 184 C293 186 298 179 302 171 C305 181 319 189 331 185 C352 179 368 158 369 132 C370 101 353 67 330 48Z" fill="url(#boneShade)" opacity=".75"/>
+    <!-- Tibia -->
+    <path d="M220 238 C244 222 274 218 301 222 C327 218 361 222 390 239 L371 276 L357 417 C355 433 344 444 328 444 L268 444 C251 444 239 433 238 416 L234 277Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M239 259 C267 247 335 247 371 260 L359 283 C330 275 273 275 245 285Z" fill="url(#boneShade)" opacity=".75"/>
+    <!-- Worn cartilage: irregular narrow bands -->
+    <path d="M231 205 C249 196 270 194 284 198 C293 201 298 210 302 214 C308 202 322 197 337 198 C356 199 372 208 383 216 L377 229 C357 221 341 217 330 220 C318 222 310 232 301 230 C292 231 283 219 271 219 C257 218 244 223 234 229Z" fill="url(#cartilage)" stroke="#16877d" stroke-width="4"/>
+    <path d="M224 231 C254 222 272 224 292 231 L302 246 C276 242 251 241 227 249Z" fill="#3da89b" opacity=".72"/>
+    <path d="M311 242 C337 232 359 236 387 246 L379 261 C352 252 333 253 315 260Z" fill="#3da89b" opacity=".72"/>
+    <!-- Patella and tendon -->
+    <path d="M205 143 C178 151 165 179 176 204 C184 222 205 229 222 216 C238 204 241 178 226 158 C220 148 214 143 205 143Z" fill="url(#bone)" stroke="#c28b4b" stroke-width="5"/>
+    <path d="M218 221 C225 238 232 247 241 260" fill="none" stroke="#c28b4b" stroke-width="10" stroke-linecap="round"/>
+    <!-- Osteophyte-like bony changes -->
+    <path d="M378 257 Q404 258 414 277 Q395 275 379 269Z" fill="#dba568" stroke="#bd8447" stroke-width="3"/>
+    <path d="M232 253 Q210 255 202 272 Q222 270 237 264Z" fill="#dba568" stroke="#bd8447" stroke-width="3"/>
+    <!-- Supporting ligament -->
+    <path d="M350 174 Q386 204 374 239" fill="none" stroke="#d18d69" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <!-- Callout lines -->
+  <path d="M386 215 L476 166 L538 166" stroke="#168e86" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="386" cy="215" r="6" fill="#168e86"/>
+  <path d="M402 270 L475 316 L538 316" stroke="#d18b4c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="402" cy="270" r="6" fill="#d18b4c"/>
+  
+</svg>
